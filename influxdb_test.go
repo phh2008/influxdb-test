@@ -11,7 +11,7 @@ import (
 )
 import influxdb2 "github.com/influxdata/influxdb-client-go/v2"
 
-var token = "aeMZ8wRve6cyaaraOnmTIrPrEbT6yw_w2wD-ogKZkMtXSiJ-3NejHLwuiVZW5DYy0MP56RyChHJy1AJQXcxk-w=e"
+var token = "abMZ8wRve6cyaaraOnmTIrPrEbT6yw_w2wD-ogKZkMtXSiJ-3NejHLwuiVZW5DYy0MP56RyChHJy1AJQXcxk-w=e"
 var url = "http://localhost:8086/"
 var client = influxdb2.NewClient(url, token)
 var org = "db01"
